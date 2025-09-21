@@ -1,0 +1,21 @@
+# Core dependencies for Upwork scraper
+requests==2.31.0
+beautifulsoup4==4.12.2
+playwright==1.40.0
+camoufox==0.0.1
+js2py==0.74
+pandas==2.1.4
+lxml==4.9.3
+six==1.16.0
+
+# Additional dependencies for Railway
+gunicorn==21.2.0
+uvicorn==0.24.0
+fastapi==0.104.1
+
+# Proxy rotation (optional)
+requests[socks]==2.31.0
+pysocks==1.7.1
+
+# System dependencies
+python-dotenv==1.0.0

@@ -1,0 +1,64 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "job_id", "title", "url", "description", "type", "level", "duration", "category", "categoryGroup_name",
+          "fixed_budget_amount", "hourly_min", "hourly_max", "currency",
+          "skills", "qualifications", "questions",
+          "ts_create", "ts_publish", "lastBuyerActivity",
+          "applicants", "clientActivity_totalHired", "clientActivity_totalInvitedToInterview", 
+          "clientActivity_invitationsSent", "clientActivity_unansweredInvites",
+          "connects_required", "payment_verified", "phone_verified",
+          "client_country", "client_industry", "client_company_size", "client_rating", "client_reviews",
+          "buyer_location_city", "buyer_location_localTime", "buyer_location_countryTimezone",
+          "buyer_jobs_postedCount", "buyer_jobs_openCount", "client_total_spent", "client_hires",
+          "buyer_avgHourlyJobsRate_amount", "buyer_stats_hoursCount", "buyer_stats_totalJobsWithHires",
+          "buyer_stats_activeAssignmentsCount", "enterpriseJob", "isContractToHire", "premium",
+          "numberOfPositionsToHire", "contractorTier"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "job_id": { "label": "Job ID", "format": "text" },
+          "title": { "label": "Job Title", "format": "text" },
+          "url": { "label": "Job Link", "format": "link" },
+          "description": { "label": "Description", "format": "text" },
+          "type": { "label": "Type", "format": "text" },
+          "level": { "label": "Expertise", "format": "text" },
+          "duration": { "label": "Duration", "format": "text" },
+          "category": { "label": "Sub-Category", "format": "text" },
+          "categoryGroup_name": { "label": "Category", "format": "text" },
+          "fixed_budget_amount": { "label": "Budget", "format": "number" },
+          "hourly_min": { "label": "Min Rate", "format": "number" },
+          "hourly_max": { "label": "Max Rate", "format": "number" },
+          "currency": { "label": "Currency", "format": "text" },
+          "skills": { "label": "Skills", "format": "array" },
+          "ts_publish": { "label": "Posted Date", "format": "date" },
+          "applicants": { "label": "Proposals", "format": "number" },
+          "clientActivity_totalHired": { "label": "Hired", "format": "number" },
+          "clientActivity_totalInvitedToInterview": { "label": "Interviewing", "format": "number" },
+          "clientActivity_invitationsSent": { "label": "Invites Sent", "format": "number" },
+          "clientActivity_unansweredInvites": { "label": "Unanswered", "format": "number" },
+          "connects_required": { "label": "Connects", "format": "number" },
+          "payment_verified": { "label": "Payment Verified", "format": "boolean" },
+          "phone_verified": { "label": "Phone Verified", "format": "boolean" },
+          "client_country": { "label": "Country", "format": "text" },
+          "client_industry": { "label": "Industry", "format": "text" },
+          "client_company_size": { "label": "Company Size", "format": "text" },
+          "client_rating": { "label": "Rating", "format": "number" },
+          "client_reviews": { "label": "Reviews", "format": "text" },
+          "buyer_location_city": { "label": "City", "format": "text" },
+          "buyer_jobs_postedCount": { "label": "Jobs Posted", "format": "number" },
+          "client_total_spent": { "label": "Total Spent", "format": "number" },
+          "client_hires": { "label": "Total Hires", "format": "number" },
+          "buyer_avgHourlyJobsRate_amount": { "label": "Avg Rate", "format": "number" }
+        }
+      }
+    }
+  }
+}

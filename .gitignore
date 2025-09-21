@@ -1,0 +1,25 @@
+__pycache__/
+*tempCodeRunnerFile.py
+.DS_Store
+
+# Config files
+config.toml
+
+# Testing files
+testing/
+test*
+multi_context.py
+multi_browser.py
+extract_request.py
+
+# Data output and logs (avoid committing large files)
+data/
+Notes.txt
+
+.gitattributes
+.dockerignore
+
+# Added by Apify CLI
+storage
+node_modules
+.venv

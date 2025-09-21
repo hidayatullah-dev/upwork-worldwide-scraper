@@ -1,0 +1,14 @@
+{
+    "actorSpecification": 1,
+    "name": "upwork-scrapper-v2",
+    "version": "0.1",
+    "buildTag": "latest",
+    "minMemoryMbytes": 4096,
+    "maxMemoryMbytes": 8192,
+    "dockerfile": "../Dockerfile",
+    "readme": "./ACTOR.md",
+    "input": "./INPUT_SCHEMA.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    }
+}
